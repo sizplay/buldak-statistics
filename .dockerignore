@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Node.js (web frontend)
+web/
+node_modules/
+
+# Test files
+test_*.py
+mock_db.sqlite
+
+# Supabase
+supabase/
+
+# Docs
+*.md
+docs/
+
+# Misc
+.DS_Store
+*.log
